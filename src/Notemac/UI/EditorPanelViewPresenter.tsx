@@ -190,7 +190,7 @@ export function EditorPanel({ tab, theme, settings, zoomLevel }: EditorPanelProp
           overviewRulerBorder: false,
           hideCursorInOverviewRuler: false,
           colorDecorators: true,
-          columnSelection: true,
+          columnSelection: false,
           copyWithSyntaxHighlighting: true,
           emptySelectionClipboard: true,
           find: {
